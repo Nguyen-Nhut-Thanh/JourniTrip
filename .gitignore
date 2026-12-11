@@ -1,0 +1,75 @@
+# Dependencies and generated builds
+node_modules/
+.next/
+.next-perf/
+dist/
+build/
+.turbo/
+*.tsbuildinfo
+
+# Local environment and Python caches
+.env*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Datasets and generated model/report files
+dataset/
+/dataset_duplicates/runs/
+/model_reports/output/
+/model_reports/.cache/
+
+# Local tests, fixtures inside test folders, and test results
+test/
+tests/
+__tests__/
+*.test.*
+*.spec.*
+test_*.py
+conftest.py
+/test.json
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+playwright-report/
+test-results/
+blob-report/
+
+# Scratch work, reference files, logs and temporary files
+/scratch/
+ThamKhao/
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+
+# Keep reusable application/data migration scripts; ignore local experiments.
+/scripts/*
+!/scripts/apply-membership.cjs
+!/scripts/apply-membership-benefits.cjs
+!/scripts/apply-voucher-audiences.cjs
+!/scripts/apply-schedule-departures.cjs
+!/scripts/apply-workforce.cjs
+!/scripts/apply-crew-finalization.cjs
+!/scripts/apply-flexible-crew.cjs
+!/scripts/apply-deputy-leader.cjs
+!/scripts/apply-tour-amenities.cjs
+!/scripts/apply-tour-summary-cleanup.cjs
+!/scripts/apply-schedule-amenities.cjs
+!/scripts/apply-schedule-attractions.cjs
+!/scripts/apply-itinerary-activities.cjs
+!/scripts/apply-schedule-templates.cjs
+!/scripts/apply-itinerary-drafts.cjs
+!/scripts/apply-vnpay.cjs
+
+/scripts_data/
+*.fixture.*
+.torch-cache/

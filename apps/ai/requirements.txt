@@ -1,0 +1,11 @@
+fastapi>=0.115,<1
+httpx>=0.28,<1
+python-dotenv>=1,<2
+uvicorn>=0.34,<1
+pydantic>=2,<3
+pydantic-settings>=2,<3
+numpy>=1.26,<3
+torch>=2.6
+torchvision>=0.21
+pillow>=11
+python-multipart>=0.0.20
